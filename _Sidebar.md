@@ -1,9 +1,11 @@
-| Command      | Key         |
-|--------------|-------------|
-| Move left    | Left arrow  |
-| Move right   | Right arrow |
-| Rotate right | Up arrow    |
-| Soft drop    | Down arrow  |
-| Hard drop    | Space       |
-| Hold block   | Left shift  |
-| Pause game   | Esc         |
+# 보고서 형식은 정해져있지 않습니다. 본인의 프로젝트에 대한 소개, 기능 (과 추가기능들) 요약 및 매뉴얼, 알고리즘 설명이 들어있으면 됩니다. 내용은 프린트본을 제출하시고 같은 내용을 깃헙 위키에도 같이 올려 놓으시면 됩니다.
+
+소개
+----
+메뉴얼
+----
+기능
+기본
+확장
+----
+요약 : 알고리즘 설명
