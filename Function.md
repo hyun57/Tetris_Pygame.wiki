@@ -3,14 +3,15 @@
 1. 7개의 블럭이 랜덤으로 나와 회전키를 누르면 각자의 모양으로 회전한다.
 2. 블럭이 좌우키를 누르면 좌우 한 칸씩 움직이고 블럭이 일정시간마다 한 칸씩 떨어진다.
 3. 바닥에 내려가면 쌓인다.
-4. board의 가장 윗 두 줄에 닿으면, 즉   
-  board의 0번째나 1번째 줄에 블럭이 존재하면
-  Game_over이다.
 
 # to Add more Function
 
 idea source : [tetris official](http://www.tetrisfriends.com)
 
+0. game_over & hard_drop(space-bar)
+ board의 가장 윗 두 줄에 닿으면, 즉   
+  board의 0번째나 1번째 줄에 블럭이 존재하면
+  Game_over이다.
 1. start screen
 start를 누르는 게 아니라 아무 키를 누르면 시작된다.
 구글의 tetris, start 이미지와 내가 만들어놓은 mino를 입체감 있게 배치했다.
