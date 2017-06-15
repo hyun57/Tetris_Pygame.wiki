@@ -1,7 +1,11 @@
 실행
+```
 python tetris.py
+```
 or 
+```
 python tetris.py
+```
 
 | Command      | Key         |
 |--------------|-------------|
