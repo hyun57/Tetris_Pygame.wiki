@@ -1,8 +1,7 @@
 # Tetris by LIm
-
 tetris made with pygame
 
-Tetris를 tetris 답게 만들자
+### Tetris를 tetris 답게 만들자
 
 idea source : [tetris official](http://www.tetrisfriends.com)
 
