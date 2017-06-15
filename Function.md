@@ -38,11 +38,11 @@ start screen의 활기한 노래가 나온다.
 3. functional additional things
 
      a. hold<Br/>
-        - 블럭이 shift를 누르면 홀드할 수 있게 구현<Br/>
+        - 블럭이 shift를 누르면 홀드할 수 있게 구현<Br/><Br/>
      b. next<Br/>
-        - 다음 3번째 블럭까지 오른쪽 상단에 출력되도록 구현<Br/>
+        - 다음 3번째 블럭까지 오른쪽 상단에 출력되도록 구현<Br/><Br/>
      c. score-goal-level<Br/>
         - drop, hard_drop, delete line (depends on number of lines)<Br/>
-        - 각각에 따른 score가 반영되고, goal 설정에 따라 score가 goal을 넘을시 레벨이 1개씩 오름<Br/>
+        - 각각에 따른 score가 반영되고, goal 설정에 따라 score가 goal을 넘을시 레벨이 1개씩 오름<Br/><Br/>
      d. level-speed system<Br/>
-        - level을 올릴때마다 게임의 loop 속도를 올리는 방법으로 난이도를 조절<Br/>
+        - level을 올릴때마다 게임의 loop 속도를 올리는 방법으로 난이도를 조절<Br/><Br/>
