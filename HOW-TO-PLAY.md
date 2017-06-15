@@ -1,4 +1,5 @@
-실행
+## 실행방법
+
 ```
 python tetris.py
 ```
@@ -6,6 +7,9 @@ or
 ```
 python tetris.py
 ```
+
+
+## How to control
 
 | Command      | Key         |
 |--------------|-------------|
