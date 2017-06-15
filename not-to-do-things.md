@@ -1,3 +1,3 @@
-## Ghost
-## T spin
-## mini game
+### Ghost
+### T spin
+### mini game
