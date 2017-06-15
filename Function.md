@@ -46,3 +46,8 @@ start screen의 활기한 노래가 나온다.
         - 각각에 따른 score가 반영되고, goal 설정에 따라 score가 goal을 넘을시 레벨이 1개씩 오름<Br/><Br/>
      d. level-speed system<Br/>
         - level을 올릴때마다 게임의 loop 속도를 올리는 방법으로 난이도를 조절<Br/><Br/>
+     e. pause<Br/>
+        - esc를 누르면 게임이 멈추고 다시 esc를 누르기 전까지는 pause loop가 돌아감<Br/><Br/>
+     f. press down key<Br/>
+        - down 방향키를 누르고 있으면 블럭이 빠르게 내려감<Br/>
+        - 누르는 동안 게임 속도를 작은 값의 constance 으로 설정<Br/><Br/>
