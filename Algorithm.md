@@ -4,9 +4,9 @@ a. hold
 <Br/>
 b. next
 - 다음 3번째 블럭까지 오른쪽 상단에 출력되도록 구현
-<img src="https://github.com/hyun57/Tetris_Pygame/tree/master/materials/image/wiki/next.png?raw=true" width="250">
+![](https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/next.png?raw=true)
 <Br/>
-<img src="https://github.com/hyun57/Tetris_Pygame/tree/master/materials/image/wiki/next1.png" width="250">
+![](https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/next1.png?raw=true)
 <Br/>
 c. score-goal-level
 - drop, hard_drop, delete line (depends on number of lines)
