@@ -12,7 +12,7 @@ b. next
 c. score-goal-level
 - drop, hard_drop, delete line (depends on number of lines)
 - 각각에 따른 score가 반영되고, goal 설정에 따라 score가 goal을 넘을시 레벨이 1개씩 오름
-<img src="https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/score.png?raw=true" width="250">
+<img src="https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/score.png?raw=true" width="1000">
 <Br/>
 
 d. level-speed system
