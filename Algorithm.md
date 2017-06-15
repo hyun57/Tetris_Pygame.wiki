@@ -1,7 +1,7 @@
 0. sound 추가
 a. hold
 - 블럭이 shift를 누르면 홀드할 수 있게 구현
-![](https://github.com/hyun57/Tetris_Pygame/tree/master/materials/image/wiki/hold.png?raw=true)
+![](https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/hold.png?raw=true)
 <Br/>
 b. next
 - 다음 3번째 블럭까지 오른쪽 상단에 출력되도록 구현
