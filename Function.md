@@ -30,7 +30,7 @@ start screen의 활기한 노래가 나온다.
   * sound 추가
   * tetris의 아기자기하면서도 각져있는 이미지를 위해 
   - [font source](http://blog.naver.com/park-yeji/220585210916)
-   font source에서 아이럽우유라는 폰트를 적용
+   에서 아이럽우유라는 폰트를 적용
 
 <img src="https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/1.png" width="250">
 
