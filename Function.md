@@ -15,33 +15,34 @@ idea source : [tetris official](http://www.tetrisfriends.com)
 start를 누르는 게 아니라 아무 키를 누르면 시작된다.
 구글의 tetris, start 이미지와 내가 만들어놓은 mino를 입체감 있게 배치했다.
 start screen의 활기한 노래가 나온다.
+
 <img src="https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/%EC%A0%9C%EB%AA%A9%20%EC%97%86%EC%9D%8C2.png" width="250">
 
 
 2. design
 어떻게 tetris 처럼 더 만들 수 있을까?
 
-* add color (tetris official color)
+  * add color (tetris official color)
    - Tetrimino 7개 의 색상을 맞게 구현
 
-* tetris board에 border draw로 격자 추가
-* 테두리에 border와 circle로 부드러운 테두리 생성
-* sound 추가
-* tetris의 아기자기하면서도 각져있는 이미지를 위해 
-[font source](http://blog.naver.com/park-yeji/220585210916)
- font source에서 아이럽우유라는 폰트를 적용
+  * tetris board에 border draw로 격자 추가
+  * 테두리에 border와 circle로 부드러운 테두리 생성
+  * sound 추가
+  * tetris의 아기자기하면서도 각져있는 이미지를 위해 
+  - [font source](http://blog.naver.com/park-yeji/220585210916)
+   font source에서 아이럽우유라는 폰트를 적용
 
 <img src="https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/1.png" width="250">
 
 
 3. functional additional things
 
-a. hold
-- 블럭이 shift를 누르면 홀드할 수 있게 구현
-b. next
-- 다음 3번째 블럭까지 오른쪽 상단에 출력되도록 구현
-c. score-goal-level
-- drop, hard_drop, delete line (depends on number of lines)
-- 각각에 따른 score가 반영되고, goal 설정에 따라 score가 goal을 넘을시 레벨이 1개씩 오름
-d. level-speed system
-- level을 올릴때마다 게임의 loop 속도를 올리는 방법으로 난이도를 조절
+     a. hold
+        - 블럭이 shift를 누르면 홀드할 수 있게 구현
+     b. next
+        - 다음 3번째 블럭까지 오른쪽 상단에 출력되도록 구현
+     c. score-goal-level
+        - drop, hard_drop, delete line (depends on number of lines)
+        - 각각에 따른 score가 반영되고, goal 설정에 따라 score가 goal을 넘을시 레벨이 1개씩 오름
+     d. level-speed system
+        - level을 올릴때마다 게임의 loop 속도를 올리는 방법으로 난이도를 조절
