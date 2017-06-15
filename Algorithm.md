@@ -1,6 +1,7 @@
 0. sound 추가
 a. hold
 - 블럭이 shift를 누르면 홀드할 수 있게 구현
+![](https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/down.png?raw=true)
 ![](https://github.com/hyun57/Tetris_Pygame/tree/master/materials/image/wiki/hold.png)
 <Br/>
 b. next
@@ -28,5 +29,5 @@ e. pause
 f. press down key
 - down 방향키를 누르고 있으면 블럭이 빠르게 내려감
 - 누르는 동안 게임 속도를 작은 값의 constance 으로 설정
-<img src="https://github.com/hyun57/Tetris_Pygame/tree/master/materials/image/wiki/down.png" width="250">
+<img src="https://github.com/hyun57/Tetris_Pygame/blob/master/materials/image/wiki/down.png" width="250">
 <Br/>
