@@ -20,3 +20,5 @@ python tetris.py
 | Hard drop    | Space       |
 | Hold block   | Left shift  |
 | Pause game   | Esc         |
+| Down faster  | press Down  |
+
